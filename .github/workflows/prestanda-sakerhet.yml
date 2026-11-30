@@ -1,0 +1,40 @@
+# Prestanda och säkerhet i CI (lektion 6).
+# Kör alltid mot den lokala butiken i jobbet – aldrig mot publika adresser.
+name: Prestanda och säkerhet
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  prestanda-sakerhet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Hämta koden
+        uses: actions/checkout@v7
+
+      - name: Installera uv och Python
+        uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.4"
+          python-version: "3.12"
+          enable-cache: true
+
+      - name: Installera paketen
+        run: uv sync --locked
+
+      - name: Starta butiken
+        run: uv run python scripts/shop.py start
+
+      # TODO 1 (lektion 6): k6-röktest mot butiken.
+      #   Installera k6 med grafana/setup-k6-action@v1 (k6-version: "2.3.0")
+      #   och kör:  k6 run -e PROFIL=rok perf/k6/load.js
+
+      # TODO 2 (lektion 6): ZAP-baslinjeskanning (passiv, attackerar inte).
+      #   Använd zaproxy/action-baseline@v0.15.0 med
+      #     target: http://127.0.0.1:8000
+      #     allow_issue_writing: false
+      #     fail_action: false
+      #   Lägg till  if: always()  på steget, så att ZAP körs även om röktestet blev rött.
+      #   Ladda ner rapporten (artefakten) och tolka tre larm i perf/k6/tolkning.md eller docs/teststrategi.md.

@@ -1,0 +1,39 @@
+{
+  "_kommentar": "Fiktivt resultat. Samma test efter att N+1 i produktsöket har rättats.",
+  "metrics": {
+    "http_req_duration": {
+      "avg": 142.7,
+      "min": 11.2,
+      "med": 118.0,
+      "max": 1120.0,
+      "p(90)": 240.0,
+      "p(95)": 310,
+      "p(99)": 640,
+      "thresholds": {
+        "p(95)<500": false,
+        "p(99)<1000": false
+      }
+    },
+    "http_req_failed": {
+      "passes": 52784,
+      "fails": 26,
+      "value": 0.0005,
+      "thresholds": {
+        "rate<0.01": false
+      }
+    },
+    "http_reqs": {
+      "count": 52810,
+      "rate": 176.0
+    },
+    "vus_max": {
+      "value": 200,
+      "min": 200,
+      "max": 200
+    },
+    "iterations": {
+      "count": 52810,
+      "rate": 176.0
+    }
+  }
+}

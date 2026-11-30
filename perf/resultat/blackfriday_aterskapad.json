@@ -1,0 +1,39 @@
+{
+  "_kommentar": "Fiktivt resultat. Marcus Erikssons lasttest veckan efter Black Friday 2026: 200 virtuella användare mot produktsöket i fem minuter. thresholds: true betyder att gränsen bröts (k6:s format).",
+  "metrics": {
+    "http_req_duration": {
+      "avg": 812.4,
+      "min": 11.2,
+      "med": 655.0,
+      "max": 4980.0,
+      "p(90)": 1402.0,
+      "p(95)": 1840,
+      "p(99)": 3120,
+      "thresholds": {
+        "p(95)<500": true,
+        "p(99)<1000": true
+      }
+    },
+    "http_req_failed": {
+      "passes": 21255,
+      "fails": 85,
+      "value": 0.004,
+      "thresholds": {
+        "rate<0.01": false
+      }
+    },
+    "http_reqs": {
+      "count": 21340,
+      "rate": 71.1
+    },
+    "vus_max": {
+      "value": 200,
+      "min": 200,
+      "max": 200
+    },
+    "iterations": {
+      "count": 21340,
+      "rate": 71.1
+    }
+  }
+}
