@@ -60,3 +60,6 @@ def test_testpersonnummer_maskeras(testpersonnummer):
 def test_syntetisk_kund_far_testpersonnummer(testpersonnummer): 
     kund = synthetic_customer(Faker("sv_SE"), testpersonnummer) 
     assert kund["personnummer"].replace("-", "") in testpersonnummer
+
+def test_tal_som_inte_klarar_luhn_lamnas_orort(): 
+    assert mask_personnummer("Kolli 1234567890") == "Kolli 1234567890" 
