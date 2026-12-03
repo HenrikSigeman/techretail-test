@@ -28,7 +28,7 @@ jobs:
         run: uv run python scripts/shop.py start
 
       - name: Installera k6
-        uses: gafana/setup-k6-action@v1
+        uses: grafana/setup-k6-action@v1
         with:
           k6-version: "2.3.0"
 
