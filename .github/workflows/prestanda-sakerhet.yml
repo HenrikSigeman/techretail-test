@@ -27,9 +27,22 @@ jobs:
       - name: Starta butiken
         run: uv run python scripts/shop.py start
 
-      # TODO 1 (lektion 6): k6-röktest mot butiken.
-      #   Installera k6 med grafana/setup-k6-action@v1 (k6-version: "2.3.0")
-      #   och kör:  k6 run -e PROFIL=rok perf/k6/load.js
+      - name: Installera k6
+        uses: gafana/setup-k6-action@v1
+        with:
+          k6-version: "2.3.0"
+
+      - name: k6-röktest
+        run: k6 run -e PROFIL=rok perf/k6/load.js
+
+      - name: ZAP-baslinjeskanning
+        if: always()
+        uses: zaproxy/action-baseline@v0.15.0
+        with:
+          target: http://127.0.0.1:8000 
+          allow_issue_writing: false 
+          fail_action: false 
+          artifact_name: zap-rapport
 
       # TODO 2 (lektion 6): ZAP-baslinjeskanning (passiv, attackerar inte).
       #   Använd zaproxy/action-baseline@v0.15.0 med
