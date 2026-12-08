@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+  <testsuite name="pytest" tests="24" failures="6" errors="0" skipped="0">
+    <properties>
+      <property name="korning" value="35"/>
+      <property name="datum" value="2026-11-20"/>
+      <property name="commit" value="48c7489"/>
+      <property name="commit_meddelande" value="Lägg till söktest och test för öresavrundning"/>
+      <property name="andrade_filer" value="tests/gui/test_sok.py, tests/api/test_api.py"/>
+    </properties>
+    <testcase classname="tests.unit.test_pricing" name="test_100_procent_rabatt_ger_pris_noll" time="0.4"/>
+    <testcase classname="tests.unit.test_pricing" name="test_frakt_tas_ut_strax_under_gransen" time="0.4"/>
+    <testcase classname="tests.unit.test_pricing" name="test_fri_frakt_precis_pa_gransen" time="5.1">
+      <properties><property name="fel_id" value="F127"/></properties>
+      <failure message="AssertionError: assert 49.0 == 0.0">AssertionError: assert 49.0 == 0.0
+    assert shipping_cost(500) == 0.0
+E   AssertionError: assert 49.0 == 0.0</failure>
+    </testcase>
+    <testcase classname="tests.unit.test_beslutstabell" name="test_beslutstabell_att_betala[R3]" time="0.4"/>
+    <testcase classname="tests.api.test_api" name="test_produkt_1_har_ratt_namn_och_pris" time="0.4"/>
+    <testcase classname="tests.api.test_api" name="test_kategorifiltret_ger_bara_verktyg" time="0.4"/>
+    <testcase classname="tests.api.test_api" name="test_okand_produkt_ger_404" time="0.4"/>
+    <testcase classname="tests.api.test_api" name="test_rabatt_raknas_pa_oren" time="5.1">
+      <properties><property name="fel_id" value="F128"/></properties>
+      <failure message="AssertionError: assert 14900 == 14990">AssertionError: assert 14900 == 14990
+    assert cart["discount_ore"] == 14990
+E   AssertionError: assert 14900 == 14990</failure>
+    </testcase>
+    <testcase classname="tests.api.test_api" name="test_utgangen_rabattkod_ger_422" time="0.4"/>
+    <testcase classname="tests.api.test_api" name="test_fler_varor_an_lagret_ger_409" time="0.4"/>
+    <testcase classname="tests.api.test_frakt" name="test_fri_frakt_fran_500_kr" time="5.1">
+      <properties><property name="fel_id" value="F129"/></properties>
+      <failure message="AssertionError: assert 4900 == 0">AssertionError: assert 4900 == 0
+    assert cart["shipping_ore"] == 0
+E   AssertionError: assert 4900 == 0</failure>
+    </testcase>
+    <testcase classname="tests.api.test_dataskydd" name="test_loggen_innehaller_inte_personnummer" time="0.4"/>
+    <testcase classname="tests.api.test_ordrar" name="test_kund_ser_sina_ordrar" time="0.4"/>
+    <testcase classname="tests.api.test_ordrar" name="test_order_skapas" time="0.4"/>
+    <testcase classname="tests.gui.test_exempel_inloggning" name="test_exempel_inloggad_kund_ser_sitt_namn" time="0.4"/>
+    <testcase classname="tests.gui.test_exempel_inloggning" name="test_exempel_fel_losenord_visar_felmeddelande" time="0.4"/>
+    <testcase classname="tests.gui.test_produkt" name="test_produktsidan_visar_namn_och_pris" time="5.1">
+      <properties><property name="fel_id" value="F130"/></properties>
+      <failure message="AssertionError: Locator expected to have text '1 499,00 kr'">AssertionError: Locator expected to have text '1 499,00 kr'
+Actual value: Söktjänsten är tillfälligt otillgänglig. Försök igen.
+Call log:
+  - expect.to_have_text with timeout 5000ms</failure>
+    </testcase>
+    <testcase classname="tests.gui.test_produkt" name="test_en_vara_i_kundvagnen_visar_1_i_badgen" time="0.4"/>
+    <testcase classname="tests.gui.test_produkt" name="test_tre_varor_i_kundvagnen_visar_3_i_badgen" time="0.4"/>
+    <testcase classname="tests.gui.test_sok" name="test_sok_lampa_ger_traffar" time="5.1">
+      <properties><property name="fel_id" value="F131"/></properties>
+      <failure message="TimeoutError: Locator.fill: Timeout 5000ms exceeded.">TimeoutError: Locator.fill: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("#sok")</failure>
+    </testcase>
+    <testcase classname="tests.gui.test_sok" name="test_sok_utan_traff_visar_besked" time="5.1">
+      <properties><property name="fel_id" value="F132"/></properties>
+      <failure message="TimeoutError: Locator.fill: Timeout 5000ms exceeded.">TimeoutError: Locator.fill: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator("#sok")</failure>
+    </testcase>
+    <testcase classname="tests.gui.test_kassa" name="test_kassan_visar_tack" time="0.4"/>
+    <testcase classname="tests.gui.test_kassa" name="test_tom_kundvagn_visar_besked" time="0.4"/>
+    <testcase classname="felsokning.instabila.test_erik_kundvagn" name="test_badgen_visar_antal_efter_kop" time="0.4"/>
+  </testsuite>
+</testsuites>

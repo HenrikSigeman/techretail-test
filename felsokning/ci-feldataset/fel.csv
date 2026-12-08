@@ -1,0 +1,206 @@
+fel_id,korning,datum,commit,test,typ,forsta_raden
+F001,1,2026-11-02,64ca51e,tests/gui/test_produkt.py::test_produktsidan_visar_namn_och_pris,failure,"AssertionError: Locator expected to have text '1 499,00 kr'"
+F002,1,2026-11-02,64ca51e,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+F003,2,2026-11-02,64ca51e,tests/gui/test_produkt.py::test_produktsidan_visar_namn_och_pris,failure,"AssertionError: Locator expected to have text '1 499,00 kr'"
+F004,3,2026-11-03,64ca51e,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+F005,4,2026-11-03,73be28f,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+F006,6,2026-11-04,73be28f,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+F007,7,2026-11-05,6ee838c,tests/api/test_api.py::test_produkt_1_har_ratt_namn_och_pris,failure,httpx.ConnectError: [Errno 111] Connection refused
+F008,7,2026-11-05,6ee838c,tests/api/test_api.py::test_kategorifiltret_ger_bara_verktyg,failure,httpx.ConnectError: [Errno 111] Connection refused
+F009,7,2026-11-05,6ee838c,tests/api/test_api.py::test_okand_produkt_ger_404,failure,httpx.ConnectError: [Errno 111] Connection refused
+F010,7,2026-11-05,6ee838c,tests/api/test_api.py::test_rabatt_raknas_pa_oren,failure,httpx.ConnectError: [Errno 111] Connection refused
+F011,7,2026-11-05,6ee838c,tests/api/test_api.py::test_utgangen_rabattkod_ger_422,failure,httpx.ConnectError: [Errno 111] Connection refused
+F012,7,2026-11-05,6ee838c,tests/api/test_api.py::test_fler_varor_an_lagret_ger_409,failure,httpx.ConnectError: [Errno 111] Connection refused
+F013,7,2026-11-05,6ee838c,tests/api/test_frakt.py::test_fri_frakt_fran_500_kr,failure,httpx.ConnectError: [Errno 111] Connection refused
+F014,7,2026-11-05,6ee838c,tests/api/test_dataskydd.py::test_loggen_innehaller_inte_personnummer,failure,httpx.ConnectError: [Errno 111] Connection refused
+F015,7,2026-11-05,6ee838c,tests/api/test_ordrar.py::test_kund_ser_sina_ordrar,failure,httpx.ConnectError: [Errno 111] Connection refused
+F016,7,2026-11-05,6ee838c,tests/api/test_ordrar.py::test_order_skapas,failure,httpx.ConnectError: [Errno 111] Connection refused
+F017,7,2026-11-05,6ee838c,tests/gui/test_exempel_inloggning.py::test_exempel_inloggad_kund_ser_sitt_namn,failure,playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8000/
+F018,7,2026-11-05,6ee838c,tests/gui/test_exempel_inloggning.py::test_exempel_fel_losenord_visar_felmeddelande,failure,playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8000/
+F019,7,2026-11-05,6ee838c,tests/gui/test_produkt.py::test_produktsidan_visar_namn_och_pris,failure,playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8000/
+F020,7,2026-11-05,6ee838c,tests/gui/test_produkt.py::test_en_vara_i_kundvagnen_visar_1_i_badgen,failure,playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8000/
+F021,7,2026-11-05,6ee838c,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8000/
+F022,7,2026-11-05,6ee838c,tests/gui/test_sok.py::test_sok_lampa_ger_traffar,failure,playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8000/
+F023,7,2026-11-05,6ee838c,tests/gui/test_sok.py::test_sok_utan_traff_visar_besked,failure,playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8000/
+F024,7,2026-11-05,6ee838c,tests/gui/test_kassa.py::test_kassan_visar_tack,failure,playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8000/
+F025,7,2026-11-05,6ee838c,tests/gui/test_kassa.py::test_tom_kundvagn_visar_besked,failure,playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8000/
+F026,7,2026-11-05,6ee838c,felsokning/instabila/test_erik_kundvagn.py::test_badgen_visar_antal_efter_kop,failure,playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8000/
+F027,8,2026-11-05,6ee838c,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+F028,8,2026-11-05,6ee838c,tests/gui/test_kassa.py::test_kassan_visar_tack,failure,AssertionError: Locator expected to have text 'Tack för din order!'
+F029,9,2026-11-06,6ee838c,tests/gui/test_produkt.py::test_produktsidan_visar_namn_och_pris,failure,"AssertionError: Locator expected to have text '1 499,00 kr'"
+F030,9,2026-11-06,6ee838c,tests/gui/test_kassa.py::test_kassan_visar_tack,failure,AssertionError: Locator expected to have text 'Tack för din order!'
+F031,10,2026-11-06,6ee838c,tests/gui/test_produkt.py::test_produktsidan_visar_namn_och_pris,failure,"AssertionError: Locator expected to have text '1 499,00 kr'"
+F032,10,2026-11-06,6ee838c,tests/gui/test_kassa.py::test_kassan_visar_tack,failure,AssertionError: Locator expected to have text 'Tack för din order!'
+F033,11,2026-11-07,f75af56,tests/gui/test_kassa.py::test_kassan_visar_tack,failure,AssertionError: Locator expected to have text 'Tack för din order!'
+F034,12,2026-11-07,f75af56,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+F035,12,2026-11-07,f75af56,tests/gui/test_kassa.py::test_kassan_visar_tack,failure,AssertionError: Locator expected to have text 'Tack för din order!'
+F036,12,2026-11-07,f75af56,felsokning/instabila/test_erik_kundvagn.py::test_badgen_visar_antal_efter_kop,failure,AssertionError: assert '0' == '1'
+F037,13,2026-11-08,f75af56,tests/gui/test_kassa.py::test_kassan_visar_tack,failure,AssertionError: Locator expected to have text 'Tack för din order!'
+F038,13,2026-11-08,f75af56,felsokning/instabila/test_erik_kundvagn.py::test_badgen_visar_antal_efter_kop,failure,AssertionError: assert '0' == '1'
+F039,14,2026-11-09,fea4699,tests/gui/test_produkt.py::test_en_vara_i_kundvagnen_visar_1_i_badgen,failure,TimeoutError: Locator.click: Timeout 5000ms exceeded.
+F040,14,2026-11-09,fea4699,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator.click: Timeout 5000ms exceeded.
+F041,14,2026-11-09,fea4699,tests/gui/test_kassa.py::test_kassan_visar_tack,failure,AssertionError: Locator expected to have text 'Tack för din order!'
+F042,14,2026-11-09,fea4699,felsokning/instabila/test_erik_kundvagn.py::test_badgen_visar_antal_efter_kop,failure,AssertionError: assert '0' == '1'
+F043,15,2026-11-09,fea4699,tests/gui/test_produkt.py::test_en_vara_i_kundvagnen_visar_1_i_badgen,failure,TimeoutError: Locator.click: Timeout 5000ms exceeded.
+F044,15,2026-11-09,fea4699,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator.click: Timeout 5000ms exceeded.
+F045,15,2026-11-09,fea4699,tests/gui/test_kassa.py::test_kassan_visar_tack,failure,AssertionError: Locator expected to have text 'Tack för din order!'
+F046,16,2026-11-10,fea4699,tests/gui/test_produkt.py::test_en_vara_i_kundvagnen_visar_1_i_badgen,failure,TimeoutError: Locator.click: Timeout 5000ms exceeded.
+F047,16,2026-11-10,fea4699,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator.click: Timeout 5000ms exceeded.
+F048,16,2026-11-10,fea4699,tests/gui/test_kassa.py::test_kassan_visar_tack,failure,AssertionError: Locator expected to have text 'Tack för din order!'
+F049,17,2026-11-10,fea4699,tests/gui/test_produkt.py::test_en_vara_i_kundvagnen_visar_1_i_badgen,failure,TimeoutError: Locator.click: Timeout 5000ms exceeded.
+F050,17,2026-11-10,fea4699,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator.click: Timeout 5000ms exceeded.
+F051,17,2026-11-10,fea4699,tests/gui/test_kassa.py::test_kassan_visar_tack,failure,AssertionError: Locator expected to have text 'Tack för din order!'
+F052,18,2026-11-11,3da5d92,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+F053,18,2026-11-11,3da5d92,felsokning/instabila/test_erik_kundvagn.py::test_badgen_visar_antal_efter_kop,failure,AssertionError: assert '0' == '1'
+F054,20,2026-11-12,3da5d92,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+F055,21,2026-11-12,6b30c6c,tests/api/test_api.py::test_produkt_1_har_ratt_namn_och_pris,error,fixture 'api_klient' not found
+F056,21,2026-11-12,6b30c6c,tests/api/test_api.py::test_kategorifiltret_ger_bara_verktyg,error,fixture 'api_klient' not found
+F057,21,2026-11-12,6b30c6c,tests/api/test_api.py::test_okand_produkt_ger_404,error,fixture 'api_klient' not found
+F058,21,2026-11-12,6b30c6c,tests/api/test_api.py::test_utgangen_rabattkod_ger_422,error,fixture 'api_klient' not found
+F059,21,2026-11-12,6b30c6c,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+F060,22,2026-11-13,6b30c6c,tests/api/test_api.py::test_produkt_1_har_ratt_namn_och_pris,error,fixture 'api_klient' not found
+F061,22,2026-11-13,6b30c6c,tests/api/test_api.py::test_kategorifiltret_ger_bara_verktyg,error,fixture 'api_klient' not found
+F062,22,2026-11-13,6b30c6c,tests/api/test_api.py::test_okand_produkt_ger_404,error,fixture 'api_klient' not found
+F063,22,2026-11-13,6b30c6c,tests/api/test_api.py::test_utgangen_rabattkod_ger_422,error,fixture 'api_klient' not found
+F064,23,2026-11-13,6b30c6c,tests/api/test_api.py::test_produkt_1_har_ratt_namn_och_pris,error,fixture 'api_klient' not found
+F065,23,2026-11-13,6b30c6c,tests/api/test_api.py::test_kategorifiltret_ger_bara_verktyg,error,fixture 'api_klient' not found
+F066,23,2026-11-13,6b30c6c,tests/api/test_api.py::test_okand_produkt_ger_404,error,fixture 'api_klient' not found
+F067,23,2026-11-13,6b30c6c,tests/api/test_api.py::test_utgangen_rabattkod_ger_422,error,fixture 'api_klient' not found
+F068,23,2026-11-13,6b30c6c,felsokning/instabila/test_erik_kundvagn.py::test_badgen_visar_antal_efter_kop,failure,AssertionError: assert '0' == '1'
+F069,24,2026-11-14,6b30c6c,tests/api/test_api.py::test_produkt_1_har_ratt_namn_och_pris,error,fixture 'api_klient' not found
+F070,24,2026-11-14,6b30c6c,tests/api/test_api.py::test_kategorifiltret_ger_bara_verktyg,error,fixture 'api_klient' not found
+F071,24,2026-11-14,6b30c6c,tests/api/test_api.py::test_okand_produkt_ger_404,error,fixture 'api_klient' not found
+F072,24,2026-11-14,6b30c6c,tests/api/test_api.py::test_utgangen_rabattkod_ger_422,error,fixture 'api_klient' not found
+F073,24,2026-11-14,6b30c6c,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+F074,24,2026-11-14,6b30c6c,felsokning/instabila/test_erik_kundvagn.py::test_badgen_visar_antal_efter_kop,failure,AssertionError: assert '0' == '1'
+F075,26,2026-11-15,34eac7a,tests/gui/test_exempel_inloggning.py::test_exempel_inloggad_kund_ser_sitt_namn,failure,TimeoutError: Page.goto: Timeout 30000ms exceeded.
+F076,26,2026-11-15,34eac7a,tests/gui/test_exempel_inloggning.py::test_exempel_fel_losenord_visar_felmeddelande,failure,TimeoutError: Page.goto: Timeout 30000ms exceeded.
+F077,26,2026-11-15,34eac7a,tests/gui/test_produkt.py::test_produktsidan_visar_namn_och_pris,failure,TimeoutError: Page.goto: Timeout 30000ms exceeded.
+F078,26,2026-11-15,34eac7a,tests/gui/test_produkt.py::test_en_vara_i_kundvagnen_visar_1_i_badgen,failure,TimeoutError: Page.goto: Timeout 30000ms exceeded.
+F079,26,2026-11-15,34eac7a,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Page.goto: Timeout 30000ms exceeded.
+F080,26,2026-11-15,34eac7a,tests/gui/test_sok.py::test_sok_lampa_ger_traffar,failure,TimeoutError: Page.goto: Timeout 30000ms exceeded.
+F081,26,2026-11-15,34eac7a,tests/gui/test_sok.py::test_sok_utan_traff_visar_besked,failure,TimeoutError: Page.goto: Timeout 30000ms exceeded.
+F082,26,2026-11-15,34eac7a,tests/gui/test_kassa.py::test_kassan_visar_tack,failure,TimeoutError: Page.goto: Timeout 30000ms exceeded.
+F083,26,2026-11-15,34eac7a,tests/gui/test_kassa.py::test_tom_kundvagn_visar_besked,failure,TimeoutError: Page.goto: Timeout 30000ms exceeded.
+F084,26,2026-11-15,34eac7a,felsokning/instabila/test_erik_kundvagn.py::test_badgen_visar_antal_efter_kop,failure,TimeoutError: Page.goto: Timeout 30000ms exceeded.
+F085,28,2026-11-16,778538a,tests/unit/test_pricing.py::test_fri_frakt_precis_pa_gransen,failure,AssertionError: assert 49.0 == 0.0
+F086,28,2026-11-16,778538a,tests/api/test_frakt.py::test_fri_frakt_fran_500_kr,failure,AssertionError: assert 4900 == 0
+F087,28,2026-11-16,778538a,tests/gui/test_produkt.py::test_produktsidan_visar_namn_och_pris,failure,"AssertionError: Locator expected to have text '1 499,00 kr'"
+F088,28,2026-11-16,778538a,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+F089,28,2026-11-16,778538a,felsokning/instabila/test_erik_kundvagn.py::test_badgen_visar_antal_efter_kop,failure,AssertionError: assert '0' == '1'
+F090,29,2026-11-17,778538a,tests/unit/test_pricing.py::test_fri_frakt_precis_pa_gransen,failure,AssertionError: assert 49.0 == 0.0
+F091,29,2026-11-17,778538a,tests/api/test_frakt.py::test_fri_frakt_fran_500_kr,failure,AssertionError: assert 4900 == 0
+F092,29,2026-11-17,778538a,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+F093,30,2026-11-17,778538a,tests/unit/test_pricing.py::test_fri_frakt_precis_pa_gransen,failure,AssertionError: assert 49.0 == 0.0
+F094,30,2026-11-17,778538a,tests/api/test_frakt.py::test_fri_frakt_fran_500_kr,failure,AssertionError: assert 4900 == 0
+F095,30,2026-11-17,778538a,tests/gui/test_produkt.py::test_produktsidan_visar_namn_och_pris,failure,"AssertionError: Locator expected to have text '1 499,00 kr'"
+F096,30,2026-11-17,778538a,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+F097,31,2026-11-18,778538a,tests/unit/test_pricing.py::test_fri_frakt_precis_pa_gransen,failure,AssertionError: assert 49.0 == 0.0
+F098,31,2026-11-18,778538a,tests/api/test_frakt.py::test_fri_frakt_fran_500_kr,failure,AssertionError: assert 4900 == 0
+F099,32,2026-11-18,778538a,tests/unit/test_pricing.py::test_fri_frakt_precis_pa_gransen,failure,AssertionError: assert 49.0 == 0.0
+F100,32,2026-11-18,778538a,tests/api/test_frakt.py::test_fri_frakt_fran_500_kr,failure,AssertionError: assert 4900 == 0
+F101,33,2026-11-19,48c7489,tests/api/test_api.py::test_produkt_1_har_ratt_namn_och_pris,failure,httpx.ConnectError: [Errno 111] Connection refused
+F102,33,2026-11-19,48c7489,tests/api/test_api.py::test_kategorifiltret_ger_bara_verktyg,failure,httpx.ConnectError: [Errno 111] Connection refused
+F103,33,2026-11-19,48c7489,tests/api/test_api.py::test_okand_produkt_ger_404,failure,httpx.ConnectError: [Errno 111] Connection refused
+F104,33,2026-11-19,48c7489,tests/api/test_api.py::test_rabatt_raknas_pa_oren,failure,httpx.ConnectError: [Errno 111] Connection refused
+F105,33,2026-11-19,48c7489,tests/api/test_api.py::test_utgangen_rabattkod_ger_422,failure,httpx.ConnectError: [Errno 111] Connection refused
+F106,33,2026-11-19,48c7489,tests/api/test_api.py::test_fler_varor_an_lagret_ger_409,failure,httpx.ConnectError: [Errno 111] Connection refused
+F107,33,2026-11-19,48c7489,tests/api/test_frakt.py::test_fri_frakt_fran_500_kr,failure,httpx.ConnectError: [Errno 111] Connection refused
+F108,33,2026-11-19,48c7489,tests/api/test_dataskydd.py::test_loggen_innehaller_inte_personnummer,failure,httpx.ConnectError: [Errno 111] Connection refused
+F109,33,2026-11-19,48c7489,tests/api/test_ordrar.py::test_kund_ser_sina_ordrar,failure,httpx.ConnectError: [Errno 111] Connection refused
+F110,33,2026-11-19,48c7489,tests/api/test_ordrar.py::test_order_skapas,failure,httpx.ConnectError: [Errno 111] Connection refused
+F111,33,2026-11-19,48c7489,tests/gui/test_exempel_inloggning.py::test_exempel_inloggad_kund_ser_sitt_namn,failure,playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8000/
+F112,33,2026-11-19,48c7489,tests/gui/test_exempel_inloggning.py::test_exempel_fel_losenord_visar_felmeddelande,failure,playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8000/
+F113,33,2026-11-19,48c7489,tests/gui/test_produkt.py::test_produktsidan_visar_namn_och_pris,failure,playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8000/
+F114,33,2026-11-19,48c7489,tests/gui/test_produkt.py::test_en_vara_i_kundvagnen_visar_1_i_badgen,failure,playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8000/
+F115,33,2026-11-19,48c7489,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8000/
+F116,33,2026-11-19,48c7489,tests/gui/test_sok.py::test_sok_lampa_ger_traffar,failure,playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8000/
+F117,33,2026-11-19,48c7489,tests/gui/test_sok.py::test_sok_utan_traff_visar_besked,failure,playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8000/
+F118,33,2026-11-19,48c7489,tests/gui/test_kassa.py::test_kassan_visar_tack,failure,playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8000/
+F119,33,2026-11-19,48c7489,tests/gui/test_kassa.py::test_tom_kundvagn_visar_besked,failure,playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8000/
+F120,33,2026-11-19,48c7489,felsokning/instabila/test_erik_kundvagn.py::test_badgen_visar_antal_efter_kop,failure,playwright._impl._errors.Error: Page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8000/
+F121,34,2026-11-19,48c7489,tests/unit/test_pricing.py::test_fri_frakt_precis_pa_gransen,failure,AssertionError: assert 49.0 == 0.0
+F122,34,2026-11-19,48c7489,tests/api/test_api.py::test_rabatt_raknas_pa_oren,failure,AssertionError: assert 14900 == 14990
+F123,34,2026-11-19,48c7489,tests/api/test_frakt.py::test_fri_frakt_fran_500_kr,failure,AssertionError: assert 4900 == 0
+F124,34,2026-11-19,48c7489,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+F125,34,2026-11-19,48c7489,tests/gui/test_sok.py::test_sok_lampa_ger_traffar,failure,TimeoutError: Locator.fill: Timeout 5000ms exceeded.
+F126,34,2026-11-19,48c7489,tests/gui/test_sok.py::test_sok_utan_traff_visar_besked,failure,TimeoutError: Locator.fill: Timeout 5000ms exceeded.
+F127,35,2026-11-20,48c7489,tests/unit/test_pricing.py::test_fri_frakt_precis_pa_gransen,failure,AssertionError: assert 49.0 == 0.0
+F128,35,2026-11-20,48c7489,tests/api/test_api.py::test_rabatt_raknas_pa_oren,failure,AssertionError: assert 14900 == 14990
+F129,35,2026-11-20,48c7489,tests/api/test_frakt.py::test_fri_frakt_fran_500_kr,failure,AssertionError: assert 4900 == 0
+F130,35,2026-11-20,48c7489,tests/gui/test_produkt.py::test_produktsidan_visar_namn_och_pris,failure,"AssertionError: Locator expected to have text '1 499,00 kr'"
+F131,35,2026-11-20,48c7489,tests/gui/test_sok.py::test_sok_lampa_ger_traffar,failure,TimeoutError: Locator.fill: Timeout 5000ms exceeded.
+F132,35,2026-11-20,48c7489,tests/gui/test_sok.py::test_sok_utan_traff_visar_besked,failure,TimeoutError: Locator.fill: Timeout 5000ms exceeded.
+F133,36,2026-11-20,48c7489,tests/unit/test_pricing.py::test_fri_frakt_precis_pa_gransen,failure,AssertionError: assert 49.0 == 0.0
+F134,36,2026-11-20,48c7489,tests/api/test_api.py::test_rabatt_raknas_pa_oren,failure,AssertionError: assert 14900 == 14990
+F135,36,2026-11-20,48c7489,tests/api/test_frakt.py::test_fri_frakt_fran_500_kr,failure,AssertionError: assert 4900 == 0
+F136,36,2026-11-20,48c7489,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+F137,36,2026-11-20,48c7489,tests/gui/test_sok.py::test_sok_lampa_ger_traffar,failure,TimeoutError: Locator.fill: Timeout 5000ms exceeded.
+F138,36,2026-11-20,48c7489,tests/gui/test_sok.py::test_sok_utan_traff_visar_besked,failure,TimeoutError: Locator.fill: Timeout 5000ms exceeded.
+F139,37,2026-11-21,9e8adf5,tests/api/test_api.py::test_rabatt_raknas_pa_oren,failure,AssertionError: assert 14900 == 14990
+F140,37,2026-11-21,9e8adf5,tests/api/test_dataskydd.py::test_loggen_innehaller_inte_personnummer,failure,AssertionError: assert '19930805-2381' not in '... personnummer=19930805-2381'
+F141,37,2026-11-21,9e8adf5,tests/gui/test_produkt.py::test_produktsidan_visar_namn_och_pris,failure,"AssertionError: Locator expected to have text '1 499,00 kr'"
+F142,37,2026-11-21,9e8adf5,tests/gui/test_sok.py::test_sok_lampa_ger_traffar,failure,TimeoutError: Locator.fill: Timeout 5000ms exceeded.
+F143,37,2026-11-21,9e8adf5,tests/gui/test_sok.py::test_sok_utan_traff_visar_besked,failure,TimeoutError: Locator.fill: Timeout 5000ms exceeded.
+F144,38,2026-11-21,9e8adf5,tests/api/test_api.py::test_rabatt_raknas_pa_oren,failure,AssertionError: assert 14900 == 14990
+F145,38,2026-11-21,9e8adf5,tests/api/test_dataskydd.py::test_loggen_innehaller_inte_personnummer,failure,AssertionError: assert '19930805-2381' not in '... personnummer=19930805-2381'
+F146,38,2026-11-21,9e8adf5,tests/gui/test_sok.py::test_sok_lampa_ger_traffar,failure,TimeoutError: Locator.fill: Timeout 5000ms exceeded.
+F147,38,2026-11-21,9e8adf5,tests/gui/test_sok.py::test_sok_utan_traff_visar_besked,failure,TimeoutError: Locator.fill: Timeout 5000ms exceeded.
+F148,39,2026-11-22,9e8adf5,tests/api/test_api.py::test_rabatt_raknas_pa_oren,failure,AssertionError: assert 14900 == 14990
+F149,39,2026-11-22,9e8adf5,tests/api/test_dataskydd.py::test_loggen_innehaller_inte_personnummer,failure,AssertionError: assert '19930805-2381' not in '... personnummer=19930805-2381'
+F150,39,2026-11-22,9e8adf5,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+F151,39,2026-11-22,9e8adf5,tests/gui/test_sok.py::test_sok_lampa_ger_traffar,failure,TimeoutError: Locator.fill: Timeout 5000ms exceeded.
+F152,39,2026-11-22,9e8adf5,tests/gui/test_sok.py::test_sok_utan_traff_visar_besked,failure,TimeoutError: Locator.fill: Timeout 5000ms exceeded.
+F153,40,2026-11-23,2e5f291,tests/api/test_api.py::test_rabatt_raknas_pa_oren,failure,AssertionError: assert 14900 == 14990
+F154,40,2026-11-23,2e5f291,tests/api/test_dataskydd.py::test_loggen_innehaller_inte_personnummer,failure,AssertionError: assert '19930805-2381' not in '... personnummer=19930805-2381'
+F155,40,2026-11-23,2e5f291,tests/gui/test_produkt.py::test_produktsidan_visar_namn_och_pris,failure,"AssertionError: Locator expected to have text '1 499,00 kr'"
+F156,40,2026-11-23,2e5f291,tests/gui/test_sok.py::test_sok_lampa_ger_traffar,failure,NameError: name 'SearchPage' is not defined
+F157,40,2026-11-23,2e5f291,tests/gui/test_sok.py::test_sok_utan_traff_visar_besked,failure,NameError: name 'SearchPage' is not defined
+F158,41,2026-11-23,2e5f291,tests/api/test_api.py::test_rabatt_raknas_pa_oren,failure,AssertionError: assert 14900 == 14990
+F159,41,2026-11-23,2e5f291,tests/api/test_dataskydd.py::test_loggen_innehaller_inte_personnummer,failure,AssertionError: assert '19930805-2381' not in '... personnummer=19930805-2381'
+F160,41,2026-11-23,2e5f291,tests/gui/test_sok.py::test_sok_lampa_ger_traffar,failure,NameError: name 'SearchPage' is not defined
+F161,41,2026-11-23,2e5f291,tests/gui/test_sok.py::test_sok_utan_traff_visar_besked,failure,NameError: name 'SearchPage' is not defined
+F162,41,2026-11-23,2e5f291,felsokning/instabila/test_erik_kundvagn.py::test_badgen_visar_antal_efter_kop,failure,AssertionError: assert '0' == '1'
+F163,42,2026-11-24,2e5f291,tests/api/test_api.py::test_rabatt_raknas_pa_oren,failure,AssertionError: assert 14900 == 14990
+F164,42,2026-11-24,2e5f291,tests/api/test_dataskydd.py::test_loggen_innehaller_inte_personnummer,failure,AssertionError: assert '19930805-2381' not in '... personnummer=19930805-2381'
+F165,42,2026-11-24,2e5f291,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+F166,42,2026-11-24,2e5f291,tests/gui/test_sok.py::test_sok_lampa_ger_traffar,failure,NameError: name 'SearchPage' is not defined
+F167,42,2026-11-24,2e5f291,tests/gui/test_sok.py::test_sok_utan_traff_visar_besked,failure,NameError: name 'SearchPage' is not defined
+F168,43,2026-11-24,2e5f291,tests/api/test_api.py::test_rabatt_raknas_pa_oren,failure,AssertionError: assert 14900 == 14990
+F169,43,2026-11-24,2e5f291,tests/api/test_dataskydd.py::test_loggen_innehaller_inte_personnummer,failure,AssertionError: assert '19930805-2381' not in '... personnummer=19930805-2381'
+F170,43,2026-11-24,2e5f291,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+F171,43,2026-11-24,2e5f291,tests/gui/test_sok.py::test_sok_lampa_ger_traffar,failure,NameError: name 'SearchPage' is not defined
+F172,43,2026-11-24,2e5f291,tests/gui/test_sok.py::test_sok_utan_traff_visar_besked,failure,NameError: name 'SearchPage' is not defined
+F173,44,2026-11-25,bf076bd,tests/api/test_api.py::test_rabatt_raknas_pa_oren,failure,AssertionError: assert 14900 == 14990
+F174,44,2026-11-25,bf076bd,tests/api/test_dataskydd.py::test_loggen_innehaller_inte_personnummer,failure,AssertionError: assert '19930805-2381' not in '... personnummer=19930805-2381'
+F175,44,2026-11-25,bf076bd,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+F176,44,2026-11-25,bf076bd,tests/gui/test_kassa.py::test_kassan_visar_tack,failure,AssertionError: Locator expected to be visible
+F177,44,2026-11-25,bf076bd,tests/gui/test_kassa.py::test_tom_kundvagn_visar_besked,failure,AssertionError: assert 2 == 0
+F178,44,2026-11-25,bf076bd,felsokning/instabila/test_erik_kundvagn.py::test_badgen_visar_antal_efter_kop,failure,AssertionError: assert '0' == '1'
+F179,45,2026-11-25,bf076bd,tests/api/test_api.py::test_rabatt_raknas_pa_oren,failure,AssertionError: assert 14900 == 14990
+F180,45,2026-11-25,bf076bd,tests/api/test_dataskydd.py::test_loggen_innehaller_inte_personnummer,failure,AssertionError: assert '19930805-2381' not in '... personnummer=19930805-2381'
+F181,45,2026-11-25,bf076bd,tests/gui/test_kassa.py::test_kassan_visar_tack,failure,AssertionError: Locator expected to be visible
+F182,45,2026-11-25,bf076bd,tests/gui/test_kassa.py::test_tom_kundvagn_visar_besked,failure,AssertionError: assert 2 == 0
+F183,46,2026-11-26,bf076bd,tests/api/test_api.py::test_rabatt_raknas_pa_oren,failure,AssertionError: assert 14900 == 14990
+F184,46,2026-11-26,bf076bd,tests/api/test_dataskydd.py::test_loggen_innehaller_inte_personnummer,failure,AssertionError: assert '19930805-2381' not in '... personnummer=19930805-2381'
+F185,46,2026-11-26,bf076bd,tests/gui/test_kassa.py::test_kassan_visar_tack,failure,AssertionError: Locator expected to be visible
+F186,46,2026-11-26,bf076bd,tests/gui/test_kassa.py::test_tom_kundvagn_visar_besked,failure,AssertionError: assert 2 == 0
+F187,47,2026-11-26,bf076bd,tests/api/test_api.py::test_rabatt_raknas_pa_oren,failure,AssertionError: assert 14900 == 14990
+F188,47,2026-11-26,bf076bd,tests/api/test_dataskydd.py::test_loggen_innehaller_inte_personnummer,failure,AssertionError: assert '19930805-2381' not in '... personnummer=19930805-2381'
+F189,47,2026-11-26,bf076bd,tests/gui/test_kassa.py::test_kassan_visar_tack,failure,AssertionError: Locator expected to be visible
+F190,47,2026-11-26,bf076bd,tests/gui/test_kassa.py::test_tom_kundvagn_visar_besked,failure,AssertionError: assert 2 == 0
+F191,48,2026-11-27,90c1858,tests/api/test_api.py::test_rabatt_raknas_pa_oren,failure,AssertionError: assert 14900 == 14990
+F192,48,2026-11-27,90c1858,tests/api/test_dataskydd.py::test_loggen_innehaller_inte_personnummer,failure,AssertionError: assert '19930805-2381' not in '... personnummer=19930805-2381'
+F193,48,2026-11-27,90c1858,tests/gui/test_produkt.py::test_produktsidan_visar_namn_och_pris,failure,"AssertionError: Locator expected to have text '1 499,00 kr'"
+F194,48,2026-11-27,90c1858,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,failure,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+F195,48,2026-11-27,90c1858,tests/gui/test_kassa.py::test_kassan_visar_tack,failure,AssertionError: Locator expected to be visible
+F196,48,2026-11-27,90c1858,tests/gui/test_kassa.py::test_tom_kundvagn_visar_besked,failure,AssertionError: assert 2 == 0
+F197,49,2026-11-27,90c1858,tests/api/test_api.py::test_rabatt_raknas_pa_oren,failure,AssertionError: assert 14900 == 14990
+F198,49,2026-11-27,90c1858,tests/api/test_dataskydd.py::test_loggen_innehaller_inte_personnummer,failure,AssertionError: assert '19930805-2381' not in '... personnummer=19930805-2381'
+F199,49,2026-11-27,90c1858,tests/gui/test_kassa.py::test_kassan_visar_tack,failure,AssertionError: Locator expected to be visible
+F200,49,2026-11-27,90c1858,tests/gui/test_kassa.py::test_tom_kundvagn_visar_besked,failure,AssertionError: assert 2 == 0
+F201,49,2026-11-27,90c1858,felsokning/instabila/test_erik_kundvagn.py::test_badgen_visar_antal_efter_kop,failure,AssertionError: assert '0' == '1'
+F202,50,2026-11-28,90c1858,tests/api/test_api.py::test_rabatt_raknas_pa_oren,failure,AssertionError: assert 14900 == 14990
+F203,50,2026-11-28,90c1858,tests/api/test_dataskydd.py::test_loggen_innehaller_inte_personnummer,failure,AssertionError: assert '19930805-2381' not in '... personnummer=19930805-2381'
+F204,50,2026-11-28,90c1858,tests/gui/test_kassa.py::test_kassan_visar_tack,failure,AssertionError: Locator expected to be visible
+F205,50,2026-11-28,90c1858,tests/gui/test_kassa.py::test_tom_kundvagn_visar_besked,failure,AssertionError: assert 2 == 0

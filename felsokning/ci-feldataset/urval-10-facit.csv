@@ -1,0 +1,11 @@
+fel_id,kategori,rotorsak
+F013,Miljöfel,Butiken startade inte i CI-jobbet (port upptagen)
+F033,Testfel,Testet förväntar fel text – kravet säger 'Tack för din beställning!' (TR-15)
+F035,Testfel,Testet förväntar fel text – kravet säger 'Tack för din beställning!' (TR-15)
+F086,Produktfel,Fraktgränsen räknas före rabatt i den nya fraktberäkningen
+F092,Instabilt test,Grönt och rött på samma commit. Räknaren visade 0 efter 5 s i de röda körningarna. Rotorsaken är inte utredd: mät 20 gånger och jämför med TR-08
+F105,Miljöfel,Butiken startade inte i CI-jobbet (port upptagen)
+F123,Produktfel,Fraktgränsen räknas före rabatt i den nya fraktberäkningen
+F134,Produktfel,Rabatten räknas i hela kronor och öresdelen kapas (TR-12)
+F161,Testfel,Page Object används utan import
+F193,Instabilt test,Sporadiskt 503 från söktjänsten

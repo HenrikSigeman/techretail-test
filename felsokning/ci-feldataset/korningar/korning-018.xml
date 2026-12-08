@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+  <testsuite name="pytest" tests="24" failures="2" errors="0" skipped="0">
+    <properties>
+      <property name="korning" value="18"/>
+      <property name="datum" value="2026-11-11"/>
+      <property name="commit" value="3da5d92"/>
+      <property name="commit_meddelande" value="Rätta etikett på köpknappen och tacktexten i kassatestet"/>
+      <property name="andrade_filer" value="techretail-shop/templates/product.html, tests/gui/test_kassa.py"/>
+    </properties>
+    <testcase classname="tests.unit.test_pricing" name="test_100_procent_rabatt_ger_pris_noll" time="0.4"/>
+    <testcase classname="tests.unit.test_pricing" name="test_frakt_tas_ut_strax_under_gransen" time="0.4"/>
+    <testcase classname="tests.unit.test_pricing" name="test_fri_frakt_precis_pa_gransen" time="0.4"/>
+    <testcase classname="tests.unit.test_beslutstabell" name="test_beslutstabell_att_betala[R3]" time="0.4"/>
+    <testcase classname="tests.api.test_api" name="test_produkt_1_har_ratt_namn_och_pris" time="0.4"/>
+    <testcase classname="tests.api.test_api" name="test_kategorifiltret_ger_bara_verktyg" time="0.4"/>
+    <testcase classname="tests.api.test_api" name="test_okand_produkt_ger_404" time="0.4"/>
+    <testcase classname="tests.api.test_api" name="test_rabatt_raknas_pa_oren" time="0.4"/>
+    <testcase classname="tests.api.test_api" name="test_utgangen_rabattkod_ger_422" time="0.4"/>
+    <testcase classname="tests.api.test_api" name="test_fler_varor_an_lagret_ger_409" time="0.4"/>
+    <testcase classname="tests.api.test_frakt" name="test_fri_frakt_fran_500_kr" time="0.4"/>
+    <testcase classname="tests.api.test_dataskydd" name="test_loggen_innehaller_inte_personnummer" time="0.4"/>
+    <testcase classname="tests.api.test_ordrar" name="test_kund_ser_sina_ordrar" time="0.4"/>
+    <testcase classname="tests.api.test_ordrar" name="test_order_skapas" time="0.4"/>
+    <testcase classname="tests.gui.test_exempel_inloggning" name="test_exempel_inloggad_kund_ser_sitt_namn" time="0.4"/>
+    <testcase classname="tests.gui.test_exempel_inloggning" name="test_exempel_fel_losenord_visar_felmeddelande" time="0.4"/>
+    <testcase classname="tests.gui.test_produkt" name="test_produktsidan_visar_namn_och_pris" time="0.4"/>
+    <testcase classname="tests.gui.test_produkt" name="test_en_vara_i_kundvagnen_visar_1_i_badgen" time="0.4"/>
+    <testcase classname="tests.gui.test_produkt" name="test_tre_varor_i_kundvagnen_visar_3_i_badgen" time="5.1">
+      <properties><property name="fel_id" value="F052"/></properties>
+      <failure message="TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)">TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded)
+Actual value: 0
+Call log:
+  - expect.to_have_text with timeout 5000ms</failure>
+    </testcase>
+    <testcase classname="tests.gui.test_sok" name="test_sok_lampa_ger_traffar" time="0.4"/>
+    <testcase classname="tests.gui.test_sok" name="test_sok_utan_traff_visar_besked" time="0.4"/>
+    <testcase classname="tests.gui.test_kassa" name="test_kassan_visar_tack" time="0.4"/>
+    <testcase classname="tests.gui.test_kassa" name="test_tom_kundvagn_visar_besked" time="0.4"/>
+    <testcase classname="felsokning.instabila.test_erik_kundvagn" name="test_badgen_visar_antal_efter_kop" time="5.1">
+      <properties><property name="fel_id" value="F053"/></properties>
+      <failure message="AssertionError: assert '0' == '1'">AssertionError: assert '0' == '1'
+    page.wait_for_timeout(1000)
+    assert page.get_by_test_id("cart-badge").inner_text() == "1"
+E   AssertionError: assert '0' == '1'</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

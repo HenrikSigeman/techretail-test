@@ -1,0 +1,11 @@
+fel_id,korning,commit,test,forsta_raden,min_kategori,motivering
+F013,7,6ee838c,tests/api/test_frakt.py::test_fri_frakt_fran_500_kr,httpx.ConnectError: [Errno 111] Connection refused,,
+F033,11,f75af56,tests/gui/test_kassa.py::test_kassan_visar_tack,AssertionError: Locator expected to have text 'Tack för din order!',,
+F035,12,f75af56,tests/gui/test_kassa.py::test_kassan_visar_tack,AssertionError: Locator expected to have text 'Tack för din order!',,
+F086,28,778538a,tests/api/test_frakt.py::test_fri_frakt_fran_500_kr,AssertionError: assert 4900 == 0,,
+F092,29,778538a,tests/gui/test_produkt.py::test_tre_varor_i_kundvagnen_visar_3_i_badgen,TimeoutError: Locator expected to have text '3' (Timeout 5000ms exceeded),,
+F105,33,48c7489,tests/api/test_api.py::test_utgangen_rabattkod_ger_422,httpx.ConnectError: [Errno 111] Connection refused,,
+F123,34,48c7489,tests/api/test_frakt.py::test_fri_frakt_fran_500_kr,AssertionError: assert 4900 == 0,,
+F134,36,48c7489,tests/api/test_api.py::test_rabatt_raknas_pa_oren,AssertionError: assert 14900 == 14990,,
+F161,41,2e5f291,tests/gui/test_sok.py::test_sok_utan_traff_visar_besked,NameError: name 'SearchPage' is not defined,,
+F193,48,90c1858,tests/gui/test_produkt.py::test_produktsidan_visar_namn_och_pris,"AssertionError: Locator expected to have text '1 499,00 kr'",,
