@@ -246,7 +246,27 @@ Jag skickar aldrig persondata till en AI-tjänst, endast krav, kod och testkonto
 Säkerhet: API:t har en behörighetsbrist (IDOR). En inloggad kund kan läsa 
 andra kunders ordrar med GET /api/orders/{id}. 
 Testet test_kund_kan_inte_lasa_annan_kunds_order i tests/api/test_api.py 
-bevisar felet. Det är markerat som känt fel med strict=True. 
+bevisar felet. Det är markerat som känt fel med strict=True.
+
+Prestanda: testet i perf/k6/load.js mäter svarstid och fel för produktsöket 
+när 40 virtuella användare söker samtidigt i 35 sekunder. 
+Gränserna kommer från krav TR-19: p95 under 500 ms, p99 under 1000 ms 
+och andel fel under 1 %. 
+Gränserna är valda för att det står i kravspecifikationen på krav TR19. Googles Performance Standards säger att gränsen för en bekväm kundupplevelse i relation till "Responsiveness" är under 500ms under p75.
+Mitt senaste lasttest gav p95 1680 ms, p99 1750 ms och 0.00 % fel, 
+så budgeten sprack. 
+Röktestet körs i pipelinen vid varje push. 
+Det fulla lasttestet bör köras inför varje release. 
+ 
+Säkerhet: ZAP-baslinjeskanningen körs i pipelinen mot den lokala butiken. 
+Tre larm ur min rapport: 
+1. Absence of Anti-CSRF Tokens (risk Low, OWASP A01). För TechRetail betyder det att det saknas skydd mot förfalskade anrop från andra webbplatser. En annan webbsida kan skicka beställningar i en annan kunds namn. 
+Beslut: ___, eftersom ___. 
+2. Content Security Policy (CSP) Header Not Set (risk Medium, OWASP A02). För TechRetail betyder det att ___. 
+Beslut: ___, eftersom ___. 
+3. Missing Anti-clickjacking Header (risk Medium, OWASP A01). För TechRetail betyder det att ___. 
+Beslut: ___, eftersom ___. 
+Skanningen hittar inte en behörighetsbrist som IDOR. Därför behövs API-testerna också. 
 
 ## 6. Hållbarhet – mätning före och efter
 

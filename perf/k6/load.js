@@ -21,9 +21,13 @@ const PROFILES = {
   blackfriday: { stages: [{ duration: '10s', target: 200 }, { duration: '20s', target: 200 }, { duration: '5s', target: 0 }] },
 };
 
-export const options = {
-  ...PROFILES[__ENV.PROFIL || 'blackfriday'],
-  summaryTrendStats: ['avg', 'min', 'med', 'max', 'p(90)', 'p(95)', 'p(99)'],
+export const options = { 
+  ...PROFILES[__ENV.PROFIL || 'blackfriday'], 
+  thresholds: { 
+    http_req_duration: ['p(95)<500', 'p(99)<1000'], 
+    http_req_failed: ['rate<0.01'], 
+  }, 
+  summaryTrendStats: ['avg', 'min', 'med', 'max', 'p(90)', 'p(95)', 'p(99)'], 
 };
 
 // Så söker kunderna: hela sortimentet, en kategori eller fritext.
