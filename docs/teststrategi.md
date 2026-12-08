@@ -261,11 +261,11 @@ Det fulla lasttestet bör köras inför varje release.
 Säkerhet: ZAP-baslinjeskanningen körs i pipelinen mot den lokala butiken. 
 Tre larm ur min rapport: 
 1. Absence of Anti-CSRF Tokens (risk Low, OWASP A01). För TechRetail betyder det att det saknas skydd mot förfalskade anrop från andra webbplatser. En annan webbsida kan skicka beställningar i en annan kunds namn. 
-Beslut: ___, eftersom ___. 
-2. Content Security Policy (CSP) Header Not Set (risk Medium, OWASP A02). För TechRetail betyder det att ___. 
-Beslut: ___, eftersom ___. 
-3. Missing Anti-clickjacking Header (risk Medium, OWASP A01). För TechRetail betyder det att ___. 
-Beslut: ___, eftersom ___. 
+Beslut: Implementera en Anti-CSRF-token, eftersom det hindrar förfalskade anrop från andra webbläsare och innebär att vi får skydd på en stor attackvektor. 
+2. Content Security Policy (CSP) Header Not Set (risk Medium, OWASP A02). För TechRetail betyder det att webbsidan är sårbar för vissa typer av attacker, bland annat Cross Site SCripting och datainjektionsattacker. 
+Beslut: Åtgärda med att implementera en konfigurerad Content-Security-Policy-Header, eftersom det gör att vi kan bestämma från vilka källor dessa anrop kan komma ifrån och är en liten implementation som skyddar mot mycket. 
+3. Missing Anti-clickjacking Header (risk Medium, OWASP A01). För TechRetail betyder det att sidan inte är skyddad från s.k ClickJacking attacker, då andra webbsidor kan visa TechRetail osynligt på sin sida och lura deras användare att klicka.
+Beslut: Åtgärda genom att konfigurera Content-Security-Policy och X-Frame-Options HTTP headers, eftersom det låter oss kontollera hurvida TechRetail kan nås genom andra webbsidor och kan implementeras samtidigt som lösningen till Content Security Policy (CSP) Header Not Set. 
 Skanningen hittar inte en behörighetsbrist som IDOR. Därför behövs API-testerna också. 
 
 ## 6. Hållbarhet – mätning före och efter
