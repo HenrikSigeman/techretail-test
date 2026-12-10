@@ -12,11 +12,10 @@ Din uppgift (G-bas):
 Dokumentera allt i docs/felsokning.md.
 """
 
-from playwright.sync_api import Page
+from playwright.sync_api import Page, expect
 
 
 def test_badgen_visar_antal_efter_kop(page: Page):
     page.goto("/produkter/3")
     page.get_by_role("button", name="Lägg i kundvagn").click()
-    page.wait_for_timeout(1000)
-    assert page.get_by_test_id("cart-badge").inner_text() == "1"
+    expect(page.get_by_test_id("cart-badge")).to_have_text("1")
