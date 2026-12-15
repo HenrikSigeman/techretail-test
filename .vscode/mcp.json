@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["@playwright/mcp@0.0.83", "--headless", "--isolated", "--browser", "chromium"]
+    },
+    "techretail-testverktyg": {
+      "command": "uv",
+      "args": ["run", "python", "-m", "mcp_server.server"]
+    }
+  }
+}
