@@ -171,6 +171,16 @@ Det kontrollerade enbart statuskoden 200.
  - **Kostnad:** Cirka 5 minuter. 
  - **Beslut:** Behållet utan ändring. Testet blir rött av rätt anledning.
 
+### 2026-12-17 · Lektion 8 · Verktyg: Copilot free
+
+- **Bad:** "Öppna http://127.0.0.1:8000, sök efter lampa och berätta vilka produkter som finns och vad de kostar. Ändra ingenting."
+- **Fick:** Namnet på två stycken produkter med deras pris. Agenten gjorde fyra stycken verktygsanrop: Navigering, skriva i sökformuläret, klicka på sökknappen och läste sidan.
+- **Kör:** /api/products?q=lampa visade att de hämtade produkterna fanns och att priset stämde.
+- **Bryt:** Jag bad agenten att söka efter guldhammare i samma butik och att berätta vad den hittar. Agenten hittade ingen produkt. /api/products?q=guldhammare visade inga produkter så svaret stämde.
+- **Data:** Ingen persondata
+- **Kostnad:** 10 minuter och fyra verktygsrop per fråga.
+- **Beslut:** Agenten gjorde rätt och höll sig till sin uppgift. Dess resultat stämde överens med det kontrollen av butikens API. Kan användas men svaren behöver kontrolleras manuellt.
+
 ---
 ## Summering (fylls i före inlämningen)
 

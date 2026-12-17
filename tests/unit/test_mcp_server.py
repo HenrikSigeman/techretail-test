@@ -45,6 +45,29 @@ def test_exempel_alla_verktyg_har_beskrivning():
     assert {"rabattpris", "sok_produkter"} <= set(tools)
     assert all(len(description) > 20 for description in tools.values())
 
+def test_fraktkostnad_49_kr_strax_under_500(): 
+    # Arrange 
+    ordervarde = 499.99 
+    # Act 
+    svar = anropa("fraktkostnad", {"ordervarde": ordervarde}) 
+    # Assert 
+    assert svar.structured_content["result"] == 49
+
+def test_fraktkostnad_fri_frakt_vid_500():
+    # Arrange
+    ordervarde = 500
+    # Act
+    svar = anropa("fraktkostnad", {"ordervarde": ordervarde})
+    # Assert
+    assert svar.structured_content["result"] == 0
+
+def test_fraktkostnad_negativt_ordervarde_ger_fel():
+    # Arrange
+    ordervarde = -1
+    # Act
+    svar = anropa("fraktkostnad", {"ordervarde": ordervarde})
+    # Assert
+    assert svar.is_error
 
 def test_exempel_rabattpris_via_mcp():
     svar = anropa("rabattpris", {"pris": 199, "procent": 15})

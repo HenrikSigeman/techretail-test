@@ -30,7 +30,7 @@ from mcp.server import MCPServer
 # Prislogiken ligger i src/. pytest hittar den själv, men servern startas också direkt.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from techretail.pricing import apply_discount  # noqa: E402
+from techretail.pricing import apply_discount, shipping_cost  # noqa: E402
 
 mcp = MCPServer(
     "techretail-testverktyg",
@@ -55,6 +55,15 @@ def sok_produkter(sokord: str, max_antal: int = 5) -> list[dict]:
     response.raise_for_status()
     return [{"id": p["id"], "namn": p["name"], "pris_kr": p["price"]} for p in response.json()["items"]]
 
+
+@mcp.tool()
+def fraktkostnad(ordervarde : float) -> float:
+    """Räkna ut frakten i kronor för ett ordervärde efter rabatt.
+    
+    Frakten är 49 kr under 500 kr och 0 kr från och med 500 kr.
+    Ett negativt ordervärde ger ett fel.
+    """
+    return shipping_cost(ordervarde)
 
 async def _list_tools() -> None:
     for tool in await mcp.list_tools():
