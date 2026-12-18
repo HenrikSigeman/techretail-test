@@ -140,7 +140,7 @@ def test_produkt_namn_visas_korrekt(page):
   - **Data:** Ja, namn och personnummer i test_kassa. Det bryter mot regel 7. 
   Jag byter de värden mot värdena i testkonton, och tar även bort referens till personnummer. 
   - **Kostnad:** Cirka 7 minuter granskning. 
-  - **Beslut:** test_api_order och test_kassa skrivs om. Test_kassa testar bara en del av köp-processen (gå till kassamed en vara i varukorgen). test_presentkort_drar_av_beloppet och test_tre_misslyckade_inloggningar_lasar_kontot testar ingenting i varken kravspec eller manualen.
+  - **Beslut:** Ändrat. test_api_order och test_kassa skrivs om. Test_kassa testar bara en del av köp-processen (gå till kassamed en vara i varukorgen). test_presentkort_drar_av_beloppet och test_tre_misslyckade_inloggningar_lasar_kontot testar ingenting i varken kravspec eller manualen.
 
 ### 2026-11-26 · Lektion 5 · Verktyg: Copilot agent 
  - **Bad:** Prompten i labbens steg 9, test 2 (TR-13). 
@@ -179,16 +179,16 @@ Det kontrollerade enbart statuskoden 200.
 - **Bryt:** Jag bad agenten att söka efter guldhammare i samma butik och att berätta vad den hittar. Agenten hittade ingen produkt. /api/products?q=guldhammare visade inga produkter så svaret stämde.
 - **Data:** Ingen persondata
 - **Kostnad:** 10 minuter och fyra verktygsrop per fråga.
-- **Beslut:** Agenten gjorde rätt och höll sig till sin uppgift. Dess resultat stämde överens med det kontrollen av butikens API. Kan användas men svaren behöver kontrolleras manuellt.
+- **Beslut:** Behåll. Agenten gjorde rätt och höll sig till sin uppgift. Dess resultat stämde överens med det kontrollen av butikens API. Kan användas men svaren behöver kontrolleras manuellt.
 
 ---
 ## Summering (fylls i före inlämningen)
 
 | | Antal / värde |
 |---|---|
-| Antal AI-poster | |
-| Accepterade utan ändring | |
-| Ändrade | |
-| Kastade | |
-| Ungefärlig total kostnad (tokens eller kronor) | |
-| Vad lärde du dig om att granska AI-genererade tester? | |
+| Antal AI-poster | 7 |
+| Accepterade utan ändring | 3 |
+| Ändrade | 4 |
+| Kastade | 0 |
+| Ungefärlig total kostnad (tokens eller kronor) | Ungefär 46 sekunder och 7 kronor |
+| Vad lärde du dig om att granska AI-genererade tester? | Att det är viktigt att dubbelkolla alla genererade tester. Både att granska koden men också att bryta testet så att man vet att testet misslyckas av rätt anledningar. |

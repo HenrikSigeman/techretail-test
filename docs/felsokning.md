@@ -61,7 +61,7 @@ Bevis: Efter ändring så är 20 av 20 test gröna.
 
 ## 2. Klassning av CI-fel
 
-*Klassa de tio felen i `felsokning/ci-feldataset/urval-10.csv` (kolumnerna min_kategori och motivering). Kör `make trafsakerhet`.*
+*Klassa de tio felen i `felsokning/ci-feldataset/urval-10.csv` (kolumnerna min_kategori och motivering). Kör ``.*
 
 | Mått | Värde |
 |---|---|

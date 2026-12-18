@@ -26,17 +26,26 @@ Målnivå: 3. Störst kulturell risk: Tid och förväntningar. Konkret förslag:
 
 | Testfall | Klass (ersätts / kompletteras / behålls manuellt) | Nivå | Motivering |
 |---|---|---|---|
-| MT-01 | Ersätts | GUI, API | Den viktigaste sekundära funktionen för webbsidan/webbshoppen. Kunder måste kunna logga in genom hemsidan, så därför är testet uppdelat dels med front-end, och dels med kommunikationen till servern (API) |
+| MT-01 | Ersätts | GUI, API | Den viktigaste sekundära funktionen för webbsidan/webbshoppen. Kunder måste kunna logga in genom hemsidan, så därför är testet uppdelat dels med front-end, och dels med kommunikationen till servern (API). Kravet säger att API:t ska returnera en token. Testet bör därför delas upp till två. |
 | MT-03 | Ersätts | API | Ett spärrat konto ska inte kunna logga in och försöket bör hanteras och testas genom vårat API. Det behövs också ingen mänsklig mellanhand utan funktionen kan testas automatiskt med ett testkonto. |
-| MT-06 | Ersätts | API | Filtrering är en viktig funktion för en sida som säljer produkter. Kan ersättas helt och hållet med automatiska tester då, även om våra produkter ändras, så kommer det alltid att förväntas samma resultat: att alla produkter som hämtas har kategorin "El och belysning", och att produkterna ska kosta mellan 100 kr och 300 kr. För att säkerställa korrekt information bör också den hämtade listan jämföras med den kompletta listan av produkter så att inte någon produkt med rätt kategori och pris inte kommit med. |
-| MT-08 | GUI | Ersätts | Ännu en viktig komponent vid online-shopping. Då all information relevant till en persons kundvagn sker lokalt så behövs det ingen test av APIet eller vår back-end. Resultatet är också enkelt och tydligt och kan därför automatiseras helt och hållet. |
-| MT-11 | Ersätts | GUI, API | Ett anrop sker från kundvagnen för att hämta rabattkoden och applicerar sedan rabatten på det slutgiltiga priset. Då det är samma varor varje gång bör testet ske automatiskt (så länge inte priserna ändras eller är del av en annan kampanj). |
-| MT-13 | Ersätts | Komponent | Behöver egentligen bara kontrollera en enda funktion. |
+| MT-04 | Ersätts | API | Vi är primärt intresserade av om rätt produkt är inkluderad i sökning av produktnamn, så det räcker med att skicka ett anrop till API-servern och läsa svaret. Kravet säger att sökningen ska vara oberoende av versaler och gemener.|
+| MT-05 | Ersätts | API | Av samma anledning som i MT-04 så räcker det med att kontrollera svaret från servern via ett API-anrop. Webbsidan behöver inte vara inblandad för att kontrollera svaret. |
+| MT-06 | Ersätts | API | Filtrering är en viktig funktion för en sida som säljer produkter. Kan ersättas helt och hållet med automatiska tester då, även om våra produkter ändras, så kommer det alltid att förväntas samma resultat: att alla produkter som hämtas har kategorin "El och belysning", och att produkterna ska kosta mellan 100 kr och 300 kr. För att säkerställa korrekt information bör också den hämtade listan jämföras med den kompletta listan av produkter så att inte någon produkt med rätt kategori och pris inte kommit med. Kontrollerar även att produkterna visas i rätt ordning enligt krav TR-06|
+| MT-07 | Ersätts | GUI | Endast svaret från ett API anrop kan inte säkerställa att produkterna visas i rätt ordning, utan behöver kontrolleras i webben. |
+| MT-08 | Ersätts | GUI | Det associerade kravet kräver att webbsidan reagerar vid förändring av kundvagnen, och ställer krav på responstid och att sidan inte ska behöva ladda om. Detta kan endast kontrolleras via webbsidan. |
+| MT-09 | Ersätts | GUI | Testet kontrollerar hur webbsidan reagerar vid ändring av innehållet i kundvagnen och bör därför utföras på webbsidan. Kravet säger också att en borttagen vara inte ska synas för användaren längre.|
+| MT-10 | Ersätts | GUI | Testet kontrollerar hur webbsidan reagerar vid ändring av innehållet i kundvagnen och bör därför utföras på webbsidan. |
+| MT-11 | Ersätts | API | Ett test som endast kontrollerar om rabatt-funktionen fungerar. Kan kontrolleras enbart genom API-anrop. |
+| MT-13 | Ersätts | Komponent | Behöver egentligen bara kontrollera en enda funktion. Kravet säger att "tom kundvagn har ingen frakt", vilket kan representeras genom att priset är 0 kr.|
 | MT-14 | Kompletteras | GUI, API | Fallet är egentligen uppdelat i två delar: funktionaliteten och upplevelsen. Funktionaliteten kan testas automatiskt, medan hurvida betalningen upplevdes "smidig" behöver en riktig människa ta ställning till. |
-| MT-19 | Behålls manuellt | GUI | Då detta test delvis inte sker regelbundet (såvida kampanjer inte följer varandra) så kan detta test fortfarande vara manuellt. Dessutom så är det bättre om en människa bedömer utseendet och hurvida bannern är läsbar på de olika operativsystemen. |
-| MT-20 | Behålls manuellt | GUI, API | Dåligt definierat test och behöver skrivas om för att tydligare sätta upp mål, tillvägagångssätt, teststeg och förväntade resultat. I sin nuvarande form kan bara en människa utföra testet. |
+| MT-15 | Kompletteras | GUI | Att utföra en beställning kan automatiseras, men en människa bör granska resultatet och se om svaret ser rätt ut på webbsidan, samt läsa bekräftelse-e-postmeddelandet. |
+| MT-17 | Behålls manuellt | --- | Då en människa förväntas bedömma om en vara köptes för mer eller mindre än 30 dagar sedan så kan testet hållas manuellt. |
+| MT-18 | Behålls manuellt | --- | Då en människa förväntas bedöma om en vara returneras på grund av att den är trasig eller om den returneras under öppet köp så kan testet behållas manuellt |
+| MT-19 | Behålls manuellt | GUI | Då detta test delvis inte sker regelbundet (såvida kampanjer inte följer varandra) så kan detta test fortfarande vara manuellt. Dessutom så är det bättre om en människa bedömer utseendet och hurvida bannern är läsbar på de olika operativsystemen. Saknar också krav. |
+| MT-20 | Behålls manuellt | --- | Testet saknar tydligt krav och bedömer enbart upplevelse, vilket lämpar sig bäst att en människa utvärderar |
 | MT-22 | Behålls manuellt | ??? | Ospecifierat test med osäker struktur. Behöver dock bara göras en gång så det finns ingen poäng med att automatisera. |
-
+| MT-23 | Behålls manuellt | GUI | Kräver en människas bedömning då kravet grundar sig i tillgänglighet |
+| MT-25 | Ersätts | GUI/API | Kravet säger att texten "Slut i lager" ska visas på produktsidan och att försök att lägga produkten i kundvagnen via API:t avvisas. Testet bör delas upp så att det bara kontrollerar en av dem i taget.|
 # Fördjupning 1
 
 | Testfall | Kriterium | Kostnad | Hur Karin gör idag |
